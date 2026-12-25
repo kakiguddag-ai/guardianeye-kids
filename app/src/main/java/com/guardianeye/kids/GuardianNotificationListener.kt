@@ -1,4 +1,3 @@
-```kotlin
 package com.guardianeye.kids
 
 import android.service.notification.NotificationListenerService
@@ -57,4 +56,3 @@ class GuardianNotificationListener : NotificationListenerService() {
         }
     }
 }
-```
