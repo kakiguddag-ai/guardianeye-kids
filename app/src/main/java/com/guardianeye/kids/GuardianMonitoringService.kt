@@ -1,4 +1,3 @@
-```kotlin
 package com.guardianeye.kids
 
 import android.app.Notification
@@ -98,4 +97,3 @@ class GuardianMonitoringService : Service() {
 
     override fun onBind(intent: Intent?): IBinder? = null
 }
-```
